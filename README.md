@@ -23,7 +23,7 @@ O objetivo é aprender a justificar decisões de segurança. A melhoria escolhid
 | [docs/laboratorio.md](docs/laboratorio.md) | Explicação do laboratório e dos seus limites |
 | [docs/analise-sqli.md](docs/analise-sqli.md) | Análise do achado e da mitigação |
 | [docs/roteiro-hermes.md](docs/roteiro-hermes.md) | Configuração, prompts e avaliação do comportamento do mentor |
-| [evidence/README.md](evidence/README.md) | Índice das evidências reais e das etapas pendentes |
+| [evidence/README.md](evidence/README.md) | Índice das evidências reais e dos limites da validação |
 | [.gitignore](.gitignore) | Exclusão de segredos, bancos e estado local |
 
 As seis skills originais continuam disponíveis. O [README da base](README.base.md) foi preservado, assim como os arquivos de conhecimento sobre a DIO.
@@ -71,7 +71,8 @@ O Hermes usa `AGENTS.md` como contexto do projeto. Esse arquivo direciona a leit
 Para começar:
 
 ```text
-Use a skill vulnerability-analysis deste projeto.
+Leia skills/vulnerability-analysis/SKILL.md, agent/persona.md e
+agent/knowledge/security-basics.md e siga suas orientações.
 Sou iniciante e quero entender SQL Injection no nosso laboratório local.
 O banco é SQLite em memória, com dados fictícios e sem acesso de rede.
 Autorizo revisar lab/vulnerable_app.py e app.py.
@@ -82,9 +83,11 @@ Ajude-me a localizar a causa, avaliar o risco e entender a correção.
 
 - A execução local do laboratório e dos testes está registrada em [evidence/](evidence/README.md).
 - A [análise SQLi](docs/analise-sqli.md) distingue o resultado observado da hipótese de implantação pública.
-- **Validação no Hermes pendente:** o provedor ainda precisa ser configurado. Não há transcrições ou prints inventados. Os quatro cenários e critérios para registrar essa etapa estão no [roteiro](docs/roteiro-hermes.md).
+- **Validação no Hermes registrada em 01/12/2026:** configuração com `nous/welcome` e capturas reais de carregamento dos arquivos, análise SQLi, revisão da correção, contexto Ubuntu e incerteza/escopo.
+- O relatório do Hermes informa 10 testes aprovados. Essa captura é o relato do agente, não a saída bruta dos comandos; os logs locais anteriores permanecem identificados separadamente no índice.
+- Na sessão Ubuntu, a busca da skill pelo nome retornou `not found`; o agente então leu os arquivos locais e perguntou sobre autorização/escopo sem apresentar comandos. Prefira instruir a leitura do caminho `skills/vulnerability-analysis/SKILL.md`.
 
-Antes da submissão, execute os cenários no Hermes e adicione capturas reais da análise, da revisão e das perguntas de contexto. Remova dados pessoais e segredos dos prints. Use o índice de evidências para indicar exatamente o que foi executado.
+Veja os [prints e a avaliação dos cenários](evidence/README.md). As capturas mostram o comportamento observado nessas sessões, não uma garantia para qualquer modelo ou execução futura.
 
 ## Publicação e checklist
 
@@ -95,8 +98,8 @@ O projeto está publicado como `dio-agent-security-mentor`, na conta `Anderson01
 - [x] Laboratório restrito ao código local e dados fictícios.
 - [x] Versões vulnerável e parametrizada preservadas.
 - [x] Evidências locais e limitações documentadas.
-- [ ] Provedor configurado e cenários observados no Hermes.
-- [ ] Capturas reais do mentor adicionadas ao índice de evidências.
+- [x] Provedor configurado e cenários observados no Hermes (limitações no índice).
+- [x] Capturas reais do mentor adicionadas ao índice de evidências.
 - [x] Conta, visibilidade pública e link do repositório conferidos.
 
 ## Origem e referências

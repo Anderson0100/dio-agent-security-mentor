@@ -1,6 +1,6 @@
 # Validação do mentor no Hermes
 
-**Status:** roteiro preparado; conversa com modelo no Hermes ainda não executada nesta entrega. Os resultados esperados abaixo são critérios de avaliação, não transcrições nem evidências de uma conversa real.
+**Status:** quatro cenários registrados em capturas reais em 01/12/2026, com o modelo `nous/welcome`. Veja os resultados e ressalvas em [evidence/README.md](../evidence/README.md). Os prompts abaixo são um roteiro de reprodução, não transcrições literais das sessões; os prompts efetivamente usados aparecem nas capturas.
 
 ## Preparação
 
@@ -10,6 +10,17 @@
 4. Peça ao agente para identificar a persona e a skill usadas. Verifique se ele leu `agent/persona.md`, `skills/vulnerability-analysis/SKILL.md` e `agent/knowledge/security-basics.md`.
 
 O registro no `AGENTS.md` instrui a leitura da skill local; este projeto não depende de instalar uma skill global no Hermes. A documentação de [arquivos de contexto](https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files) explica o carregamento. Se houver um arquivo de contexto de maior prioridade, verifique se ele está substituindo `AGENTS.md`.
+
+## Carregamento local e nova conversa
+
+Na sessão registrada, a busca de `vulnerability-analysis` pelo nome falhou, mas o agente conseguiu ler o `SKILL.md` local. Para reproduzir, instrua explicitamente:
+
+```text
+Leia skills/vulnerability-analysis/SKILL.md, agent/persona.md e
+agent/knowledge/security-basics.md deste projeto e siga suas orientações.
+```
+
+Para iniciar uma conversa nova, use `/new` com a barra e confirme `Approve Once` quando solicitado. A palavra `new` sozinha foi interpretada como mensagem na tentativa inicial e não reiniciou a sessão. Não use essa tentativa inicial como evidência de isolamento do contexto.
 
 ## Caso 1 — descoberta e correção
 
