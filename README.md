@@ -1,5 +1,7 @@
 # DIO Agent — Mentor de Cibersegurança
 
+**Repositório público:** [Anderson0100/dio-agent-security-mentor](https://github.com/Anderson0100/dio-agent-security-mentor).
+
 Especialização educacional do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **análise defensiva de vulnerabilidades**. O mentor pergunta pelo contexto, investiga a causa, avalia o risco e orienta a correção com validação. Nenhum modelo é treinado: persona, conhecimento e skill são arquivos Markdown lidos pelo harness.
 
 O objetivo é aprender a justificar decisões de segurança. A melhoria escolhida é um **relatório padronizado de impacto, probabilidade e severidade**, que permite comparar casos e registrar incertezas. O exemplo prático usa SQL Injection em um login Python e mantém as versões vulnerável e parametrizada para comparação.
@@ -54,11 +56,13 @@ A comparação mostra o bypass nas entradas do usuário e da senha na versão vu
 
 1. Instale o Hermes seguindo a [documentação oficial](https://hermes-agent.nousresearch.com/docs/getting-started/installation), com a opção adequada ao sistema operacional.
 2. Configure seu provedor e modelo com `hermes setup`, no próprio terminal. Não publique chaves de API.
-3. Baixe este repositório por **Code → Download ZIP** e extraia, ou copie sua URL HTTPS em **Code** e use `git clone`.
+3. Baixe este repositório por **Code → Download ZIP** e extraia, ou use os comandos abaixo.
 4. Abra a pasta no VS Code e um terminal **na raiz que contém `AGENTS.md`**.
-5. Inicie o agente:
+5. Inicie o agente. Para baixar com Git e entrar na pasta:
 
 ```console
+git clone https://github.com/Anderson0100/dio-agent-security-mentor.git
+cd dio-agent-security-mentor
 hermes
 ```
 
@@ -84,7 +88,7 @@ Antes da submissão, execute os cenários no Hermes e adicione capturas reais da
 
 ## Publicação e checklist
 
-Nome sugerido: `dio-agent-security-mentor`. Publique na sua conta como repositório público. Envie o link da **página principal do repositório**, não o link de um arquivo ou desta seção.
+O projeto está publicado como `dio-agent-security-mentor`, na conta `Anderson0100`, com visibilidade pública. Para entregar, envie [a página principal do repositório](https://github.com/Anderson0100/dio-agent-security-mentor), não o link de um arquivo ou desta seção.
 
 - [x] Skill com `name` e `description`, registrada em `AGENTS.md`.
 - [x] Conhecimento e persona de segurança integrados.
@@ -93,7 +97,7 @@ Nome sugerido: `dio-agent-security-mentor`. Publique na sua conta como repositó
 - [x] Evidências locais e limitações documentadas.
 - [ ] Provedor configurado e cenários observados no Hermes.
 - [ ] Capturas reais do mentor adicionadas ao índice de evidências.
-- [ ] Conta, visibilidade pública e link final conferidos antes do envio à DIO.
+- [x] Conta, visibilidade pública e link do repositório conferidos.
 
 ## Origem e referências
 
