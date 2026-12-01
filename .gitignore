@@ -10,3 +10,17 @@ Thumbs.db
 # Logs e temporários
 *.log
 .tmp/
+
+# Python e dados locais
+__pycache__/
+*.py[cod]
+.venv/
+*.db
+*.sqlite*
+.pytest_cache/
+
+# Segredos e estado pessoal do harness
+.env
+.env.*
+.hermes/
+AGENTS.override.md

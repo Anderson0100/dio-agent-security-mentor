@@ -1,0 +1,25 @@
+Execução real do laboratório — 2026-12-01 (America/Bahia)
+Python 3.14.3; SQLite 3.50.4
+Comando: python -m unittest discover -s tests -v
+Código de saída: 0
+SHA-256 dos arquivos testados:
+app.py: b333b64fd603ead64bab50225bf0856362cee627900ca971cd2305d4e8d3a835
+lab/database.py: 7d00e8367a982c7c7568a5e1be8d2dc5fccd7db47d23c8ae98a0d7543e506ae1
+lab/vulnerable_app.py: 69b09817ae206601e52b485b16784225fa9fe8fe4b91279aea2b485fdcddfb99
+tests/test_login.py: dcbad531e81616029abe15eeb4eac2d8d0b1a2496b79f8bf3ca18a0c41597b53
+
+test_apostrophe_in_legitimate_username (test_login.LoginTests.test_apostrophe_in_legitimate_username) ... ok
+test_empty_credentials_are_rejected (test_login.LoginTests.test_empty_credentials_are_rejected) ... ok
+test_password_bypass_is_reproduced_and_blocked (test_login.LoginTests.test_password_bypass_is_reproduced_and_blocked) ... ok
+test_sql_like_text_is_valid_literal_data (test_login.LoginTests.test_sql_like_text_is_valid_literal_data) ... ok
+test_statement_like_input_does_not_change_database (test_login.LoginTests.test_statement_like_input_does_not_change_database) ... ok
+test_unicode_username_remains_valid (test_login.LoginTests.test_unicode_username_remains_valid) ... ok
+test_unknown_user_is_rejected (test_login.LoginTests.test_unknown_user_is_rejected) ... ok
+test_username_bypass_is_reproduced_and_blocked (test_login.LoginTests.test_username_bypass_is_reproduced_and_blocked) ... ok
+test_valid_credentials_work_before_and_after (test_login.LoginTests.test_valid_credentials_work_before_and_after) ... ok
+test_wrong_password_is_rejected (test_login.LoginTests.test_wrong_password_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.004s
+
+OK
