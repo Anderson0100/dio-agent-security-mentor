@@ -6,6 +6,29 @@ Especialização educacional do [DIO Agent](https://github.com/digitalinnovation
 
 O objetivo é aprender a justificar decisões de segurança. A melhoria escolhida é um **relatório padronizado de impacto, probabilidade e severidade**, que permite comparar casos e registrar incertezas. O exemplo prático usa SQL Injection em um login Python e mantém as versões vulnerável e parametrizada para comparação.
 
+## Fluxo de análise e validação
+
+```mermaid
+flowchart LR
+    A[Estudante apresenta contexto] --> B[Persona e skill AppSec]
+    B --> C[Hipóteses e evidências]
+    C --> D[Correção defensiva]
+    D --> E[Testes locais em SQLite]
+    E --> F[Relatório e limitações]
+    F -->|Evidências insuficientes| C
+```
+
+Os testes automatizados do GitHub Actions verificam o laboratório Python,
+não o comportamento de modelos de IA. Eles executam somente com dados fictícios
+em SQLite local. Para reproduzir a suíte:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+[Ver execuções de CI](https://github.com/Anderson0100/dio-agent-security-mentor/actions).
+
+
 ## O que foi criado ou alterado
 
 | Arquivo | Função |
